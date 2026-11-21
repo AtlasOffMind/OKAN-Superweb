@@ -68,14 +68,6 @@
       "secondaryLinkLabel": "¡Reserva tu ticket ya!",
       "items": [
         {
-          "date": "20 nov 2026",
-          "title": "TEDx Cancún — Presentación de Ernesto Tamayo, con participación de alumnos de OKAN presentando “El Laberinto de las Alas”",
-          "desc": "Auditorio STOA, horario por definir.",
-          "image": "/images/News/TEDx_Ecos_Website.webp",
-          "href": "https://www.ted.com/tedx/events/69352",
-          "secondaryHref": ""
-        },
-        {
           "date": "27 nov 2026",
           "title": "Muestra Final del Laboratorio del Intérprete Escénico Expandido: cuerpo, acción y composición en danza contemporánea",
           "desc": "Foro Hiram Sánchez, 19:00 h. Presentada por alumnos de las Licenciaturas en Actuación y Danza de OKAN, como cierre del proceso PRAD / Saberes Danzados 2026.",
@@ -485,6 +477,14 @@
     "readMore": "Ver más",
     "news": {
       "items": [
+        {
+          "date": "20 nov 2026",
+          "title": "TEDx Cancún — Presentación de Ernesto Tamayo, con participación de alumnos de OKAN presentando “El Laberinto de las Alas”",
+          "desc": "Auditorio STOA, horario por definir.",
+          "image": "/images/News/TEDx_Ecos_Website.webp",
+          "href": "https://www.ted.com/tedx/events/69352",
+          "secondaryHref": ""
+        },
         {
           "date": "13 nov 2026",
           "title": "Clase abierta. Laboratorio del Intérprete Escénico Expandido: cuerpo, acción y composición en danza contemporánea — Tercera salida al público",
