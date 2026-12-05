@@ -68,14 +68,6 @@
       "secondaryLinkLabel": "¡Reserva tu ticket ya!",
       "items": [
         {
-          "date": "27 nov 2026",
-          "title": "Muestra Final del Laboratorio del Intérprete Escénico Expandido: cuerpo, acción y composición en danza contemporánea",
-          "desc": "Foro Hiram Sánchez, 19:00 h. Presentada por alumnos de las Licenciaturas en Actuación y Danza de OKAN, como cierre del proceso PRAD / Saberes Danzados 2026.",
-          "image": "/images/News/Laboratorio escenico.webp",
-          "href": "https://quintanaroohoy.com/cultura/danza-contemporanea-cancun-okan/",
-          "secondaryHref": ""
-        },
-        {
           "date": "6 feb 2027",
           "title": "“La mirada de los invisibles”, de Saúl Enríquez — OKAN Laboratorio Escénico",
           "desc": "Foro Hiram Sánchez, 19:00 h. Dirección escénica: Ernesto Tamayo Benítez. Primer montaje escénico de OKAN Laboratorio Escénico.",
@@ -477,6 +469,22 @@
     "readMore": "Ver más",
     "news": {
       "items": [
+        {
+          "date": "2 dic 2026",
+          "title": "OKAN CONECTA",
+          "desc": "OKAN inicia una experiencia de vinculación educativa con AMCE, integrando el arte escénico, el diálogo y la orientación vocacional para estudiantes de preparatoria.",
+          "image": "",
+          "href": "",
+          "secondaryHref": ""
+        },
+        {
+          "date": "27 nov 2026",
+          "title": "Muestra Final del Laboratorio del Intérprete Escénico Expandido: cuerpo, acción y composición en danza contemporánea",
+          "desc": "Foro Hiram Sánchez, 19:00 h. Presentada por alumnos de las Licenciaturas en Actuación y Danza de OKAN, como cierre del proceso PRAD / Saberes Danzados 2026.",
+          "image": "/images/News/Laboratorio escenico.webp",
+          "href": "https://quintanaroohoy.com/cultura/danza-contemporanea-cancun-okan/",
+          "secondaryHref": ""
+        },
         {
           "date": "20 nov 2026",
           "title": "TEDx Cancún — Presentación de Ernesto Tamayo, con participación de alumnos de OKAN presentando “El Laberinto de las Alas”",

@@ -68,22 +68,6 @@
       "secondaryLinkLabel": "Book your ticket",
       "items": [
         {
-          "date": "Nov 20, 2026",
-          "title": "TEDx Cancún — Ernesto Tamayo, with OKAN students presenting “El Laberinto de las Alas”",
-          "desc": "Auditorio STOA. Schedule to be announced.",
-          "image": "/images/News/TEDx_Ecos_Website.webp",
-          "href": "https://www.ted.com/tedx/events/69352",
-          "secondaryHref": ""
-        },
-        {
-          "date": "Nov 27, 2026",
-          "title": "Final showcase of the Expanded Stage Performer Laboratory: body, action and composition in contemporary dance",
-          "desc": "Foro Hiram Sánchez, 7:00 pm. Presented by students from OKAN's Acting and Dance bachelor's programs, closing the PRAD / Saberes Danzados 2026 process.",
-          "image": "/images/News/Laboratorio escenico.webp",
-          "href": "https://quintanaroohoy.com/cultura/danza-contemporanea-cancun-okan/",
-          "secondaryHref": ""
-        },
-        {
           "date": "Feb 6, 2027",
           "title": "“La mirada de los invisibles”, by Saúl Enríquez — OKAN Stage Laboratory",
           "desc": "Foro Hiram Sánchez, 7:00 pm. Stage direction: Ernesto Tamayo Benítez. First production by OKAN Stage Laboratory.",
@@ -485,6 +469,30 @@
     "readMore": "Read more",
     "news": {
       "items": [
+        {
+          "date": "2 dic 2026",
+          "title": "OKAN CONECTA",
+          "desc": "OKAN is launching an educational engagement initiative with AMCE, integrating performing arts, dialogue, and vocational guidance for high school students.j",
+          "image": "",
+          "href": "",
+          "secondaryHref": ""
+        },
+        {
+          "date": "Nov 27, 2026",
+          "title": "Final showcase of the Expanded Stage Performer Laboratory: body, action and composition in contemporary dance",
+          "desc": "Foro Hiram Sánchez, 7:00 pm. Presented by students from OKAN's Acting and Dance bachelor's programs, closing the PRAD / Saberes Danzados 2026 process.",
+          "image": "/images/News/Laboratorio escenico.webp",
+          "href": "https://quintanaroohoy.com/cultura/danza-contemporanea-cancun-okan/",
+          "secondaryHref": ""
+        },
+        {
+          "date": "Nov 20, 2026",
+          "title": "TEDx Cancún — Ernesto Tamayo, with OKAN students presenting “El Laberinto de las Alas”",
+          "desc": "Auditorio STOA. Schedule to be announced.",
+          "image": "/images/News/TEDx_Ecos_Website.webp",
+          "href": "https://www.ted.com/tedx/events/69352",
+          "secondaryHref": ""
+        },
         {
           "date": "Nov 13, 2026",
           "title": "Open class: Expanded Stage Performer Laboratory: body, action and composition in contemporary dance — Third public showing",
