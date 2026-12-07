@@ -165,23 +165,6 @@ export const faculty: FacultyMember[] = [
             "In film, she has worked in research, screenwriting and content development for documentary and audiovisual projects, and has coordinated training initiatives in community and documentary filmmaking. She has taught at university level at institutions including the National School of Anthropology and History, the Autonomous University of Mexico City and Universidad de la Comunicación, in programs related to documentary and audiovisual media. She is the author and editor of publications on Mexican documentary cinema and anthropological studies. At OKAN, she leads Visual Anthropology workshops and teaches Philosophical Thought and Critical Thinking and Appreciation of the Arts, integrating cultural research methods, critical image analysis and humanistic reflection into the performing arts."],
     },
     {
-        name: "Jorge Pedro Hernández Medero",
-        file: "/images/profesores/Jorge-Pedro-Hernández-Medero.png",
-        role: "Docente",
-        roleEn: "Faculty Member",
-        bio: "Licenciado en Arte Danzario, especialidad Folklore, y Máster en Cultura Audiovisual por la Universidad de las Artes (ISA), con formación en Teatro y categoría de Director Artístico de Espectáculos Musicales de Primer Nivel. Cuenta con más de veinte años de experiencia como director artístico, coreógrafo, actor y creador escénico, y ha desarrollado su trayectoria en espectáculos musicales, danza, teatro, televisión y proyectos de difusión cultural.  En OKAN es profesor de Expresión Corporal y forma parte de la Dirección Artística de los espectáculos orientados a la industria del entretenimiento turístico, integrando su experiencia en movimiento, composición escénica y dirección artística a los procesos de formación y creación profesional de la escuela.",
-        bioEn: "He holds a Bachelor's degree in Dance Art, specializing in Folklore, and a Master's degree in Audiovisual Culture from the University of the Arts (ISA), along with theatre training and the qualification of First-Level Artistic Director of Musical Shows. He has more than twenty years of experience as an artistic director, choreographer, actor and performing arts creator, and has worked in musical shows, dance, theatre, television and cultural outreach projects. At OKAN, he teaches Body Expression and is part of the Artistic Direction team for shows aimed at the tourist entertainment industry, bringing his experience in movement, stage composition and artistic direction to the school's professional training and creative work.",
-    },
-    {
-        name: "Juan Alberto Reyes",
-        file: "/images/profesores/Juan_Alberto.jpg",
-        role: "Docente",
-        roleEn: "Faculty Member",
-        bio: "Juan Alberto Reyes Pérez es bailarín, coreógrafo y docente cubano con 15 años de trayectoria artística. Licenciado en Arte Danzario, especialidad Folklore, por la Universidad de las Artes de Cuba (ISA), cuenta con formación en danza moderna, contemporánea y folklórica. Primer bailarín y coreógrafo de la Compañía Verdarte, ha participado en producciones teatrales, musicales, televisivas y festivales internacionales. Entre sus reconocimientos destacan el Premio Ramiro Guerra a la Mejor Interpretación Masculina en Danza Folklórica (2024) y el Premio Caricato a la Mejor Coreografía de Espectáculos Musicales (2025). Su experiencia pedagógica abarca ballet clásico, danza contemporánea, folklore cubano y danzas yoruba. En OKAN se integra como profesor de Danza.",
-        bioEn: "Juan Alberto Reyes Pérez is a Cuban dancer, choreographer and educator with 15 years of artistic experience. He holds a Bachelor's degree in Dance Art, specializing in Folklore, from the University of the Arts of Cuba (ISA), and has trained in modern, contemporary and folkloric dance. He is principal dancer and choreographer with Compañía Verdarte and has taken part in theatre, musical, television and international festival productions. His awards include the Ramiro Guerra Award for Best Male Performance in Folkloric Dance (2024) and the Caricato Award for Best Choreography in Musical Shows (2025). His teaching experience includes classical ballet, contemporary dance, Cuban folklore and Yoruba dances. At OKAN, he joins the faculty as a dance instructor.",
-
-    },
-    {
         name: "Doriam Díaz Goenaga",
         file: "/images/profesores/Doriam.jpeg",
         role: "Psicóloga",

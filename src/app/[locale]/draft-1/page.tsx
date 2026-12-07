@@ -130,8 +130,8 @@ export default async function Draft1Home({
           {/* Bloques 1 y 2: Actuación y Danza con sus fotos de fondo */}
           {(
             [
-              ["acting", "/images/Pograms/Actuacion.webp"],
-              ["dance", "/images/Pograms/Danza.webp"],
+              ["acting", "/images/Pograms/Acting.webp"],
+              ["dance", "/images/Pograms/Dance.webp"],
             ] as const
           ).map(([key, image]) => (
             <article
